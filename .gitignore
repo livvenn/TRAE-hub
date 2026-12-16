@@ -1,0 +1,18 @@
+# 环境变量（含真实 API Key 与密钥，不提交；示例见 .env.example）
+.env
+.env.local
+.env.*.local
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 日志与临时文件
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
