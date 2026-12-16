@@ -16,3 +16,6 @@ env/
 *.tmp
 Thumbs.db
 .DS_Store
+
+# 独立子项目（各自维护 git 仓库与远程）
+game-portfolio/
